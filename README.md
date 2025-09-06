@@ -1,7 +1,6 @@
-# 👋initium👋
+# 👋initium👋 <img src="images/logo.png"  width="30px" height="30px" alt="logo"></img><br/>
 
 첫 번째 깃허브 레포지토리 `initum'에 오신 걸 환영합니다.
-![initium 로고](https://github.com/ekwjd76/initium/blob/main/images/Gemini_Generated_Image_ra0x54ra0x54ra0x?raw=true)
 
 ### 🌟 프로젝트 소개 🌟
 
@@ -11,3 +10,7 @@
 ### ✨감사합니다 ✨
 
 _ps. **initium** : '시작' or '출발' 이라는 뜻의 라틴어_
+
+---
+
+all things made by 원다정
